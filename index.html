@@ -29,26 +29,52 @@
 
   <p class="tag">😎</p>
 
-  <div class="music-player">
-    <h3>🎵 Our Music</h3>
+  <div class="music-player premium-player">
 
-  <audio id="music" loop preload="auto">
-    <source src="background-music.mp3" type="audio/mpeg">
-</audio>
+    <div class="music-heading">
+        <span class="music-icon">🎵</span>
+        <div>
+            <h3>SHABNAMI SURAYO</h3>
+            <p>LAYLI</p>
+        </div>
+    </div>
 
-    <button id="playBtn">▶ Play</button>
+    <audio id="music" loop preload="auto">
+        <source src="background-music.mp3" type="audio/mpeg">
+    </audio>
 
-    <label>🔊 Овоз</label>
+    <div class="music-visualizer">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <button id="playBtn">▶ PLAY</button>
+
+    <label>🔊 Volume</label>
     <input
         type="range"
         id="volume"
         min="0"
         max="1"
-        step="0.1"
+        step="0.01"
         value="0.7"
     >
+
 </div>
 </main>
 <script src="script.js"></script>
+<!-- INTRO ANIMATION -->
+<div id="intro">
+    <div class="intro-stars"></div>
+    <div class="portal"></div>
+    <h1>KENJAEV MINBARSHO</h1>
+    <h1>HUSENZODA SAIDMUROD</h1>
+    <p>OFFICAL</p>
+</div> 
 </body>
 </html>
